@@ -15,8 +15,9 @@
   <link rel="icon" href="assets/brand/mok/mok-icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/brand/mok/mok-icon-180.png">
   <link rel="preload" href="assets/fonts/outfit-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=bistroodle-20261121e">
-  <script src="script.js?v=bistroodle-20261121e" defer></script>
+  <script>try { if (localStorage.getItem('emelans-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}</script>
+  <link rel="stylesheet" href="styles.css?v=theme-20261226">
+  <script src="script.js?v=theme-20261226" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -29,6 +30,7 @@
         <a href="#contact" class="nav-contact"><span data-i18n="navContact">Say hello</span><span aria-hidden="true">↗</span></a>
       </nav>
       <button class="language-button" id="language-toggle" aria-label="Türkçeye geç" title="Türkçeye geç"><span id="language-label">TR</span></button>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><span aria-hidden="true">&#9790;</span></button>
     </div>
   </header>
   <main id="main">

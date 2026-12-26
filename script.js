@@ -136,3 +136,7 @@
   });
   setLanguage(language);
 })();
+const themeRoot = document.documentElement;
+const themeToggle = document.getElementById('theme-toggle');
+const syncThemeToggle = () => { const dark = themeRoot.dataset.theme === 'dark'; const label = themeRoot.lang === 'tr' ? 'Koyu tema' : 'Dark mode'; themeToggle.setAttribute('aria-pressed', String(dark)); themeToggle.setAttribute('aria-label', label); themeToggle.title = label; themeToggle.firstElementChild.textContent = dark ? '\u2600' : '\u263e'; };
+if (themeToggle) { syncThemeToggle(); themeToggle.addEventListener('click', () => { const dark = themeRoot.dataset.theme !== 'dark'; if (dark) themeRoot.dataset.theme = 'dark'; else delete themeRoot.dataset.theme; try { localStorage.setItem('emelans-theme', dark ? 'dark' : 'light'); } catch (e) {} syncThemeToggle(); }); new MutationObserver(syncThemeToggle).observe(themeRoot, { attributes: true, attributeFilter: ['lang'] }); }

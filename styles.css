@@ -316,3 +316,20 @@ html:not(.js-ready) #project-open { display: none; }
   *,*:before,*:after { animation: none!important; transition: none!important; }
   .js-motion .reveal { opacity: 1; transform: none; }
 }
+/* Theme switch */
+.theme-toggle { flex: 0 0 44px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); font-size: 22px; line-height: 1; }
+.theme-toggle:hover { background: var(--surface); }
+html:not(.js-ready) .theme-toggle { display: none; }
+html[data-theme=dark] { color-scheme: dark; --paper: #14211f; --ink: #f0f5ee; --muted: #b3c4b9; --accent: #8fcbb4; --line: #385048; --surface: #1d302a; }
+html[data-theme=dark] .site-header { background: #14211ff5; }
+html[data-theme=dark] .wordmark .brand-frame, html[data-theme=dark] .studio-signature .brand-frame, html[data-theme=dark] .footer-brand { background: #f4f5f0; border-radius: 8px; }
+html[data-theme=dark] .mini-world { background: #20332d; border-color: var(--line); }
+html[data-theme=dark] .featured-project, html[data-theme=dark] .notebook-symbol, html[data-theme=dark] .studio-focus { border-color: var(--line); }
+html[data-theme=dark] .project-stage { background: #283e34; }
+html[data-theme=dark] .contact-section, html[data-theme=dark] .studio-focus { background: #1d302a; }
+html[data-theme=dark] .muted-heading { color: #a5bbae; }
+html[data-theme=dark] .phone { border-color: #07100d; background: #07100d; }
+html[data-theme=dark] .site-footer { background: #0d1714; color: #eaf1ec; --muted: #acbdb1; }
+html[data-theme=dark] .footer-links a:hover { color: #f4f5f0; }
+@media (max-width: 800px) { .header-inner { gap: 12px; } .header-inner .brand-frame { width: 160px; } .navigation { gap: 16px; } .language-button { padding-left: 12px; } }
+@media (max-width: 600px) { .header-inner { gap: 6px; } .header-inner .brand-frame { width: clamp(110px, 32vw, 152px); } .language-button { padding-left: 8px; min-width: 40px; } .theme-toggle { flex-basis: 40px; width: 40px; height: 40px; font-size: 20px; } }
